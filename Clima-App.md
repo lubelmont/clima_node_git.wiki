@@ -1,4 +1,4 @@
-# **Clima App** wiki!
+# **Nuestra applicacion** wiki!
 
 * **Información Multilingüe:** Nuestra aplicación ofrece pronósticos del tiempo en español e inglés, lo que la hace accesible para una audiencia global. Los usuarios pueden cambiar el idioma de la interfaz según sus preferencias.
 
